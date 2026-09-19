@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamizarasi Sivaraman | ECE & Software Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0b0f19',
+                        cardBg: '#111827',
+                        accentCyan: '#06b6d4',
+                        accentIndigo: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glow-effect {
+            box-shadow: 0 0 25px -5px rgba(6, 182, 212, 0.2);
+        }
+        .glow-effect-indigo {
+            box-shadow: 0 0 25px -5px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-cyan-500 selection:text-slate-950">
+
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#home" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center font-bold text-lg text-white shadow-lg group-hover:scale-105 transition-transform">
+                    TS
+                </div>
+                <div>
+                    <span class="font-bold text-lg tracking-tight bg-gradient-to-r from-cyan-400 to-indigo-400 bg-clip-text text-transparent">Tamizarasi Sivaraman</span>
+                    <span class="block text-xs text-slate-400 font-medium">ECE • Software Aspirant</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#certifications" class="hover:text-cyan-400 transition-colors">Certifications</a>
+                <a href="#coding" class="hover:text-cyan-400 transition-colors">Coding Practice</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Action buttons / Mobile menu toggle -->
+            <div class="flex items-center space-x-4">
+                <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-xl text-sm font-semibold bg-gradient-to-r from-cyan-500 to-indigo-600 text-white shadow-lg hover:opacity-90 transition-opacity">
+                    Let's Connect
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white p-2 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">About</a>
+            <a href="#skills" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">Skills</a>
+            <a href="#projects" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">Projects</a>
+            <a href="#certifications" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">Certifications</a>
+            <a href="#coding" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">Coding Practice</a>
+            <a href="#contact" class="block py-2 text-slate-300 hover:text-cyan-400 font-medium">Contact</a>
+        </div>
+    </header>
+
+    <section id="home" class="relative pt-32 pb-20 md:pt-44 md:pb-32 overflow-hidden">
+        <!-- Background decorative glows -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 left-1/3 w-[400px] h-[400px] bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-cyan-400 text-xs font-medium tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                        <span>Open to Software & IT Placement Opportunities</span>
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Hi, I'm <span class="bg-gradient-to-r from-cyan-400 via-indigo-400 to-indigo-500 bg-clip-text text-transparent">Tamizarasi Sivaraman</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-slate-300 font-normal max-w-2xl mx-auto lg:mx-0">
+                        Final-year ECE engineering student passionate about software development, robust problem solving, database management, web technologies, and Quantum Machine Learning.
+                    </p>
+
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-semibold shadow-lg hover:shadow-cyan-500/25 transition-all flex items-center space-x-2">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <a href="#contact" class="px-6 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 font-semibold hover:bg-slate-800 transition-colors flex items-center space-x-2">
+                            <i class="fa-regular fa-envelope text-cyan-400"></i>
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+
+                    <div class="pt-4 flex items-center justify-center lg:justify-start space-x-5 text-slate-400">
+                        <span class="text-xs uppercase tracking-wider font-semibold text-slate-500">Connect:</span>
+                        <a href="https://www.linkedin.com/in/tamizarasi-sivaraman-599528314" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/50 transition-all">
+                            <i class="fa-brands fa-linkedin-in text-lg"></i>
+                        </a>
+                        <a href="https://github.com/Tamizarasi" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/50 transition-all">
+                            <i class="fa-brands fa-github text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Hero Card / Quick Info -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-900/80 backdrop-blur-md border border-slate-800 p-6 sm:p-8 rounded-3xl glow-effect space-y-6">
+                        <div class="flex items-center space-x-4 border-b border-slate-800 pb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-2xl font-bold">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold text-lg">Education</h3>
+                                <p class="text-sm text-cyan-400">B.Tech / B.E. in Electronics & Communication Engg.</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 text-sm text-slate-300">
+                            <div class="flex items-start space-x-3">
+                                <i class="fa-solid fa-university text-indigo-400 mt-1"></i>
+                                <div>
+                                    <span class="font-semibold text-white block">Sri Manakula Vinayagar Engineering College</span>
+                                    <span class="text-slate-400">Puducherry</span>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fa-solid fa-calendar-days text-indigo-400 mt-1"></i>
+                                <div>
+                                    <span class="font-semibold text-white block">Expected Graduation</span>
+                                    <span class="text-slate-400">2027</span>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fa-solid fa-bullseye text-indigo-400 mt-1"></i>
+                                <div>
+                                    <span class="font-semibold text-white block">Career Focus</span>
+                                    <span class="text-slate-400">Software development, IT placements, rigorous technical preparation (Aptitude, DSA, DBMS & OOP).</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-2">
+                            <div class="inline-block w-full text-center py-3 rounded-xl bg-slate-950 border border-slate-800 text-xs font-semibold text-indigo-400 tracking-wider">
+                                DRIVEN BY CURIOSITY & CODE
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-slate-900/50 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20">About Me</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Bridging Hardware & Software Engineering</h2>
+                <p class="text-slate-400 text-base">Get to know my academic background, technical interests, and professional aspirations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-3xl space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl font-bold">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Software Development & QML Focus</h3>
+                        <p class="text-slate-300 leading-relaxed text-sm">
+                            I am a final-year engineering student with an interest in software development, Python, Java, DBMS, SQL, web technologies, and Quantum Machine Learning. Currently, I am engaged in a major project exploring Quantum Machine Learning and Variational Quantum Classifiers.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed text-sm">
+                            My core objective is to cultivate strong software engineering fundamentals through hands-on coding practice, targeted internships, and thorough placement preparation covering aptitude, logical reasoning, and core computer science concepts.
+                        </p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800 flex items-center space-x-4 text-xs font-medium text-slate-400">
+                        <span class="flex items-center space-x-1.5"><i class="fa-solid fa-check text-cyan-400"></i><span>Problem Solving</span></span>
+                        <span class="flex items-center space-x-1.5"><i class="fa-solid fa-check text-cyan-400"></i><span>Clean Code</span></span>
+                        <span class="flex items-center space-x-1.5"><i class="fa-solid fa-check text-cyan-400"></i><span>Continuous Learner</span></span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-3xl space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-xl font-bold">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Placement Preparation & Goals</h3>
+                        <p class="text-slate-300 leading-relaxed text-sm">
+                            I am actively preparing for software and IT placement opportunities by mastering essential recruitment evaluation pillars:
+                        </p>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-chevron-right text-xs text-cyan-400"></i>
+                                <span>Aptitude, Logical Reasoning & Verbal Ability</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-chevron-right text-xs text-cyan-400"></i>
+                                <span>Python & Java Programming & Problem Solving</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-chevron-right text-xs text-cyan-400"></i>
+                                <span>SQL & Database Management Systems (DBMS)</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-solid fa-chevron-right text-xs text-cyan-400"></i>
+                                <span>Technical Interviews & Group Discussion readiness</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span>Status: Ready for Opportunities</span>
+                            <span class="text-cyan-400 font-semibold">2027 Graduate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20">Technical Expertise</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Skills & Core Competencies</h2>
+                <p class="text-slate-400 text-base">A comprehensive breakdown of my programming languages, databases, web technologies, and CS fundamentals.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Programming Languages -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4 hover:border-cyan-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-terminal"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Programming</h3>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">Python</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">Java</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">C / C++</span>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4 hover:border-indigo-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-lg">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Database & SQL</h3>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">DBMS</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">SQL & Relational DB</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Normalization</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Functional Dependencies</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Relational Algebra</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">MongoDB Atlas (Basics)</span>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4 hover:border-cyan-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">Web Technologies</h3>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">HTML</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">CSS</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">JavaScript</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-cyan-300 font-medium">PHP</span>
+                    </div>
+                </div>
+
+                <!-- CS Fundamentals -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4 hover:border-indigo-500/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-lg">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white">CS Fundamentals</h3>
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Object-Oriented Programming</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Data Structures & Algorithms</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Operating Systems</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-indigo-300 font-medium">Computer Networks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-slate-900/50 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20">Practical Work</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Projects & Academic Work</h2>
+                <p class="text-slate-400 text-base">Showcasing practical hardware-software projects and accurate contributions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-3xl space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold border border-cyan-500/20">Hardware / IoT</span>
+                            <span class="text-xs text-slate-500 font-medium">Team Project</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Adaptive Three-Phase Voltage Stabilization</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Hardware-based system designed for monitoring three-phase electrical conditions and dynamically switching between phases based on detected voltage parameters.
+                        </p>
+                        
+                        <div class="space-y-2 pt-2">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Components & Tech:</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">Arduino UNO</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">4-Channel Relay</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">Potentiometers</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">LEDs & Buzzer</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">Arduino C++</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-950/60 p-4 rounded-2xl border border-slate-800/80">
+                            <span class="text-xs font-bold text-cyan-400 block mb-1">My Actual Contribution:</span>
+                            <p class="text-xs text-slate-300">Prepared the comprehensive project presentation (PPT) and technical report documentation as part of the team.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-3xl space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-semibold border border-indigo-500/20">Web Development</span>
+                            <span class="text-xs text-slate-500 font-medium">Web Implementation</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Expense Tracker Web Page</h3>
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Web page created in connection with an expense tracking application framework, focusing on clean layout and responsive presentation.
+                        </p>
+
+                        <div class="space-y-2 pt-2">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Technologies:</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">HTML5</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">CSS3</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-300">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-950/60 p-4 rounded-2xl border border-slate-800/80">
+                            <span class="text-xs font-bold text-indigo-400 block mb-1">My Actual Contribution:</span>
+                            <p class="text-xs text-slate-300">Worked with an existing code implementation and utilized it to construct and refine the webpage interface. (Note: Did not independently build the complete full-stack backend application).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-indigo-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20">Credentials & Growth</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Certifications & Professional Training</h2>
+                <p class="text-slate-400 text-base">Verified courses, technical internships, and skill badges earned across recognized platforms.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cert 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-cyan-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-bold">NPTEL Elite</span>
+                        <span class="text-xs text-slate-500">IIT Kharagpur</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">Programming in Java</h3>
+                    <p class="text-xs text-slate-400">Score: 62% (Elite certificate)</p>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-indigo-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 text-xs font-bold">NPTEL Elite</span>
+                        <span class="text-xs text-slate-500">IIT Madras</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">Python for Data Science</h3>
+                    <p class="text-xs text-slate-400">Score: 72% (Elite certificate)</p>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-cyan-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-bold">Internship</span>
+                        <span class="text-xs text-slate-500">June 2025</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">Eaton – Power Quality Internship</h3>
+                    <p class="text-xs text-slate-400">Industrial power quality and electrical systems training.</p>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-indigo-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 text-xs font-bold">Training</span>
+                        <span class="text-xs text-slate-500">March 2025</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">TVS Training & Services</h3>
+                    <p class="text-xs text-slate-400">Electric Vehicle Technology training program.</p>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-cyan-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-bold">NIELIT</span>
+                        <span class="text-xs text-slate-500">January 2026</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">VLSI for Beginners</h3>
+                    <p class="text-xs text-slate-400">Fundamental concepts of Very Large Scale Integration.</p>
+                </div>
+
+                <!-- Cert 6 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-indigo-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 text-xs font-bold">TARAS</span>
+                        <span class="text-xs text-slate-500">August 2025</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">VLSI Design and Verification</h3>
+                    <p class="text-xs text-slate-400">Design methodologies and verification standards.</p>
+                </div>
+
+                <!-- Additional Badges & Training -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-cyan-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-bold">Automation</span>
+                        <span class="text-xs text-slate-500">UiPath</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">UiPath Training</h3>
+                    <p class="text-xs text-slate-400">Automation / AI Automation & Control Flow training.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-indigo-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 text-xs font-bold">MathWorks</span>
+                        <span class="text-xs text-slate-500">Online</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">MATLAB Training</h3>
+                    <p class="text-xs text-slate-400">MATLAB and related analytical online courses.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3 hover:border-cyan-500/50 transition-all">
+                    <div class="flex items-center justify-between">
+                        <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-bold">Database</span>
+                        <span class="text-xs text-slate-500">MongoDB</span>
+                    </div>
+                    <h3 class="font-bold text-white text-base">MongoDB Training</h3>
+                    <p class="text-xs text-slate-400">NoSQL database fundamentals and cloud atlas concepts.</p>
+                </div>
+            </div>
+
+            <!-- Badges Bar -->
+            <div class="mt-8 bg-slate-900/60 border border-slate-800 p-6 rounded-3xl flex flex-wrap items-center justify-around gap-4 text-xs font-medium text-slate-400">
+                <span class="flex items-center space-x-2"><i class="fa-solid fa-cloud text-cyan-400"></i><span>AWS Cloud Club – SMVEC Member</span></span>
+                <span class="flex items-center space-x-2"><i class="fa-brands fa-google text-cyan-400"></i><span>Google Developers / Kotlin Badges</span></span>
+                <span class="flex items-center space-x-2"><i class="fa-brands fa-microsoft text-cyan-400"></i><span>Microsoft Learn / Azure Badges</span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="coding" class="py-20 bg-slate-900/50 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20">Problem Solving</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Coding Practice & LeetCode Examples</h2>
+                <p class="text-slate-400 text-base">Regular practice on LeetCode, HackerRank, and CodeChef focusing on arrays, strings, and fundamental algorithms.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Example Problem Cards -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">Easy / Math</span>
+                    <h3 class="font-bold text-white text-base">Palindrome Number</h3>
+                    <p class="text-xs text-slate-400">Determining if an integer reads the same backward as forward.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">Easy / Math</span>
+                    <h3 class="font-bold text-white text-base">Reverse Integer</h3>
+                    <p class="text-xs text-slate-400">Reversing digits of a signed 32-bit integer safely.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-indigo-400 font-bold uppercase tracking-wider">String Manipulation</span>
+                    <h3 class="font-bold text-white text-base">Implement strStr()</h3>
+                    <p class="text-xs text-slate-400">Finding the first occurrence of a substring in a string.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-indigo-400 font-bold uppercase tracking-wider">String Manipulation</span>
+                    <h3 class="font-bold text-white text-base">Valid Palindrome</h3>
+                    <p class="text-xs text-slate-400">Validating alphanumeric palindromes considering case insensitivity.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">String Problem</span>
+                    <h3 class="font-bold text-white text-base">Defanging an IP Address</h3>
+                    <p class="text-xs text-slate-400">Replacing every period "." with "[.]".</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">Array / Search</span>
+                    <h3 class="font-bold text-white text-base">Find Words Containing Character</h3>
+                    <p class="text-xs text-slate-400">Locating indices of words containing a target character.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-indigo-400 font-bold uppercase tracking-wider">Logic / Math</span>
+                    <h3 class="font-bold text-white text-base">Count Even Digit Sum</h3>
+                    <p class="text-xs text-slate-400">Computing numbers with even sum of digits up to limit.</p>
+                </div>
+
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-3">
+                    <span class="text-xs text-indigo-400 font-bold uppercase tracking-wider">Basic Logic</span>
+                    <h3 class="font-bold text-white text-base">Convert Temperature</h3>
+                    <p class="text-xs text-slate-400">Converting Celsius to Kelvin and Fahrenheit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+                <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20">Get In Touch</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Let's Connect & Collaborate</h2>
+                <p class="text-slate-400 text-base">Reach out for software and IT placement opportunities, technical discussions, or professional networking.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center max-w-4xl mx-auto">
+                <!-- Contact info cards -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-400 block font-medium">Location</span>
+                                <span class="text-white font-semibold">Puducherry, India</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-lg">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-400 block font-medium">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/tamizarasi-sivaraman-599528314" target="_blank" class="text-cyan-400 hover:underline text-sm font-semibold truncate block max-w-[200px] sm:max-w-xs">tamizarasi-sivaraman-599528314</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900 border border-slate-800 p-6 rounded-3xl space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-lg">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-400 block font-medium">GitHub</span>
+                                <a href="https://github.com/Tamizarasi" target="_blank" class="text-cyan-400 hover:underline text-sm font-semibold truncate block max-w-[200px] sm:max-w-xs">github.com/Tamizarasi</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Mock -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-900 border border-slate-800 p-8 rounded-3xl space-y-6">
+                        <h3 class="text-xl font-bold text-white">Send a Message</h3>
+                        <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Name</label>
+                                <input type="text" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyan-500 transition-colors" placeholder="Recruiter / Professional Name">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Email / Organization</label>
+                                <input type="text" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyan-500 transition-colors" placeholder="email@company.com">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-300 mb-1.5">Message</label>
+                                <textarea rows="4" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyan-500 transition-colors resize-none" placeholder="Discussing placement or software development opportunities..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-semibold text-sm shadow-lg hover:opacity-90 transition-opacity">
+                                Send Message
+                            </button>
+                        </form>
+                        <div id="form-success" class="hidden p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs text-center font-semibold">
+                            Thank you! Your message has been noted successfully.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 border-t border-slate-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center font-bold text-sm text-white">
+                    TS
+                </div>
+                <span class="text-sm font-bold text-slate-300">Tamizarasi Sivaraman</span>
+            </div>
+
+            <p class="text-xs text-slate-500">
+                © 2027 Tamizarasi Sivaraman. B.Tech ECE • Sri Manakula Vinayagar Engineering College. All rights reserved.
+            </p>
+
+            <div class="flex items-center space-x-4 text-slate-400 text-sm">
+                <a href="https://www.linkedin.com/in/tamizarasi-sivaraman-599528314" target="_blank" class="hover:text-cyan-400"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/Tamizarasi" target="_blank" class="hover:text-cyan-400"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Form submit handler without alert()
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = document.getElementById('contact-form');
+            const successMsg = document.getElementById('form-success');
+            
+            form.reset();
+            successMsg.classList.remove('hidden');
+            
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
